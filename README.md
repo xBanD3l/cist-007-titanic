@@ -18,11 +18,13 @@ CIST-007-70538 · Foundations - Machine/Deep Learning
 
 The random forest achieved 80.4% accuracy, 87.0% precision, 58.0% recall, and 0.696 F1 on the local holdout.
 
+Kaggle accepted `submission.csv` and reported a public leaderboard accuracy of **0.78229 (78.229%)**. [Kaggle My Submissions](https://www.kaggle.com/competitions/titanic/submissions)
+
 ## Submit
 
-1. Upload `submission.csv` to the Titanic competition. Record the resulting accuracy in the notebook’s **Kaggle leaderboard** section. [Kaggle competition](https://www.kaggle.com/competitions/titanic) · [My Submissions](https://www.kaggle.com/competitions/titanic/submissions)
-2. Upload the completed `Titanic_Survival.ipynb` to the Canvas assignment. The written findings are included in the notebook. [Canvas Project 1](https://wvm.instructure.com/courses/69934/assignments/1673548)
-3. Keep the GitHub copy in sync with the version submitted to Canvas. The notebook already links to the private repository. Your instructor will need access to open it. [GitHub repository](https://github.com/xBanD3l/cist-007-titanic)
+Upload `Titanic_Survival.ipynb` to Canvas. The notebook includes the written findings, Kaggle score, and GitHub link. [Canvas Project 1](https://wvm.instructure.com/courses/69934/assignments/1673548)
+
+Your instructor will need access to open the private repository. [GitHub repository](https://github.com/xBanD3l/cist-007-titanic)
 
 ## Rerun locally
 
