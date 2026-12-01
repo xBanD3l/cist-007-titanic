@@ -20,11 +20,7 @@ The random forest achieved 80.4% accuracy, 87.0% precision, 58.0% recall, and 0.
 
 Kaggle accepted `submission.csv` and reported a public leaderboard accuracy of **0.78229 (78.229%)**. [Kaggle My Submissions](https://www.kaggle.com/competitions/titanic/submissions)
 
-## Submit
 
-Upload `Titanic_Survival.ipynb` to Canvas. The notebook includes the written findings, Kaggle score, and GitHub link. [Canvas Project 1](https://wvm.instructure.com/courses/69934/assignments/1673548)
-
-Your instructor will need access to open the private repository. [GitHub repository](https://github.com/xBanD3l/cist-007-titanic)
 
 ## Rerun locally
 
